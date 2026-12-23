@@ -1,0 +1,8 @@
+{
+  "entity.player.attack.strong": { "replace": true, "sounds": [ { "name": "random/orb", "volume": 0.55, "pitch": 1.35 } ] },
+  "entity.player.attack.crit": { "replace": true, "sounds": [ { "name": "note/pling", "volume": 0.45, "pitch": 1.5 } ] },
+  "entity.player.attack.knockback": { "replace": true, "sounds": [ { "name": "random/orb", "volume": 0.6, "pitch": 1.2 } ] },
+  "entity.player.attack.weak": { "replace": true, "sounds": [ { "name": "random/orb", "volume": 0.3, "pitch": 1.1 } ] },
+  "entity.player.attack.sweep": { "replace": true, "sounds": [ { "name": "random/orb", "volume": 0.3, "pitch": 1.5 } ] },
+  "entity.player.attack.nodamage": { "replace": true, "sounds": [ { "name": "random/orb", "volume": 0.2, "pitch": 1.0 } ] }
+}
